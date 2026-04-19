@@ -79,15 +79,6 @@ An IoT-based system for real-time weight measurement and automated sales trackin
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IndhujaSadayappan&show_icons=true&hide_border=true&title_color=0078D4&icon_color=0078D4&text_color=333" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IndhujaSadayappan&layout=compact&hide_border=true&title_color=0078D4&text_color=333" height="165" />
-</div>
-
----
-
 ## Leadership & Involvement
 
 - Executive Member, **Ravi Varma Creative Club** — Kongu Engineering College
