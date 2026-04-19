@@ -56,9 +56,9 @@ A secure digital inspection platform featuring geo-tagged photos, timestamped re
 ---
 
 ### Skill Challenge Application
-**MongoDB · Express.js · React.js · Node.js (MERN)** &nbsp;|&nbsp; Oct 2025 – Dec 2025
+**MongoDB · Express.js · React.js · Node.js · Docker · Jenkins** &nbsp;|&nbsp; Oct 2025 – Dec 2025
 
-A full-stack web application enabling users to participate in skill-based challenges, submit progress, and track achievements. Built with a responsive UI and efficient backend architecture using the MERN stack.
+A full-stack web application enabling users to participate in skill-based challenges, submit progress, and track achievements. Built with a responsive UI and efficient backend architecture using the MERN stack. Implemented a CI/CD pipeline using Jenkins and Docker for automated builds and containerized deployment.
 
 ---
 
